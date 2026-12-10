@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://polycarp-portofolio.vercel.app/sitemap.xml
