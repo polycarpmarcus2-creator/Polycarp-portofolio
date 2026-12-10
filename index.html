@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Polycarp Magati||Full stack Developer</title>
+    <title>Polycarp Magati | Full-Stack Developer</title>
     <meta name="description"
       content="Polycarp Magati is a Software Engineering student and full-stack web developer building practical web applications using JavaScript, React, Node.js, Express and PostgreSQL.">
 
@@ -13,6 +13,10 @@
 <meta name="author" content="Polycarp Magati">
 
 <meta name="robots" content="index, follow">
+<meta name="theme-color" content="#f2f7f3">
+<script>
+try { document.documentElement.dataset.theme = localStorage.getItem('portfolio-theme') === 'dark' ? 'dark' : 'light'; } catch { document.documentElement.dataset.theme = 'light'; }
+</script>
 
 <meta property="og:title" content="Polycarp Magati | Full-Stack Developer">
 
@@ -21,39 +25,41 @@
 
 <meta property="og:type" content="website">
 
-<meta property="og:image" content="https://yourdomain.com/preview.png">
+<meta property="og:site_name" content="Polycarp Magati Portfolio">
 
-<meta property="og:url" content="https://yourdomain.com">
-
-    <link rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abel&family=Inter:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 
 </head>
 <body>
 <header>
     <nav class="navbar">
-         <h1 class="logo">Polycarp Magati</h1>
-        <ul class="nav-list">
+        <a class="logo" href="#home" aria-label="Polycarp Magati home">Polycarp Magati</a>
+        <ul class="nav-list" id="primary-nav">
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#experience">Experience</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
-<!--hambuger dropdown-->
-        <button  id="mobile-menu">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
+        <div class="nav-controls">
+            <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark theme" aria-pressed="false">
+                <i class="fa-solid fa-moon" aria-hidden="true"></i><span>Dark theme</span>
+            </button>
+            <button type="button" id="mobile-menu" aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
     </nav>
-</header> 
-<!--hambuger dropdown-->
+</header>
 <hr>
 
 <main>
-    <section class="hero-section" id="Home">
+    <section class="hero-section" id="home">
         <div class="hero-container">
 
 
@@ -70,7 +76,7 @@
     <p class="bio-text">
         I build modern, responsive web applications and practical
         digital solutions that solve real-world problems using
-        JavaScript, HTML,css, Node.js, Express and PostgreSQL.
+        JavaScript, HTML, CSS, Node.js, Express and PostgreSQL.
     </p>
     </div>
     </div>
@@ -80,7 +86,6 @@
 <section class="about-section" id="about">
     <div class="about-container">
 
-```
     <div class="section-heading">
         <h2>About Me</h2>
         <p>Get to know me</p>
@@ -98,7 +103,7 @@
 
             <p>
                 My development journey focuses on full-stack web
-                development, working with JavaScript,HTML,css,React(learning), Node.js,
+                development, working with JavaScript, HTML, CSS, React (currently learning), Node.js,
                 Express and PostgreSQL.
             </p>
 
@@ -132,7 +137,7 @@
             </div>
 
             <div class="skill-card">
-                <h3></i>Backend Development</h3>
+                <h3>Backend Development</h3>
                 <p><i class="fa-brands fa-node-js"></i>  Node.js</p>
                 <p><i class="fa-solid fa-server"></i>   Express.js</p>
                 <p><i class="fa-solid fa-network-wired"></i>  REST APIs</p>
@@ -146,7 +151,7 @@
             <div class="skill-card">
                 <h3>Development Tools</h3>
                 <p><i class="fa-brands fa-github"></i>  Git & GitHub</p>
-                <p><i class="fa-solid fa-rocket"></i>  Postman</p>
+                <p><i class="fa-solid fa-paper-plane"></i>  Postman</p>
                 <p><i class="fa-solid  fa-code"></i>  VS Code</p>
             </div>
 
@@ -170,9 +175,9 @@
                     <h3>Finora</h3>
 
                     <p>
-                        A personal finance tracking application that helps
-                        users manage income, expenses and monitor their
-                        financial activities.
+                        A personal finance tracker for recording income and expenses,
+                        organizing categories, reviewing monthly analytics, and
+                        keeping savings and borrowing activity in view.
                     </p>
 
                     <div class="project-tech">
@@ -188,7 +193,7 @@
                 </div>
             </div>
 
-            <!-- Makao Kisii -->
+            <!-- GusiiHub -->
             <div class="project-card">
                 <div class="project-info">
                     <h3>GusiiHub</h3>
@@ -196,9 +201,9 @@
                     
 
                     <p>
-                        A housing discovery platform designed to connect
-                        tenants with landlords in Kisii, making house
-                        hunting easier and more accessible.
+                        A housing and community marketplace for Kisii. GusiiHub helps
+                        people discover homes, connect with landlords, and
+                        find local items listed by registered users.
                     </p>
 
                    
@@ -213,12 +218,9 @@
 
                     <a href="https://gusiihub-frontend.vercel.app/" class="project-link">View Project</a>
 
-                    <span class="project-status in-progress">In Progress</span>
+                    <span class="project-status project-live">Live</span>
                 </div>
-                </div>
-                
             </div>
-
         </div>
     </div>
 </section>
@@ -257,8 +259,9 @@
                 <p>
                     Building practical web applications using
                     JavaScript,Html5,css3,React, Node.js, Express and PostgreSQL.
-                    Currently iterating and scaling Finora ,developing Gusii Hub and exploring solutions
-                    to real-world problems through software.
+                    Currently improving Finora and growing GusiiHub, a live housing and
+                    community marketplace, while exploring solutions to
+                    real-world problems through software.
                 </p>
             </div>
 
@@ -294,16 +297,16 @@
                     Email Me
                 </a>
 
-                <a href="https://github.com/polycarpmarcus2-creator"  target="_blank">
+                <a href="https://github.com/polycarpmarcus2-creator" target="_blank" rel="noopener noreferrer">
                     GitHub
                 </a>
 
-                <a href="https://www.linkedin.com/in/polycarp-magati-12b23336a/"  target="_blank">
+                <a href="https://www.linkedin.com/in/polycarp-magati-12b23336a/" target="_blank" rel="noopener noreferrer">
                     LinkedIn
                 </a>
                 </div>
 
-                <p>Chat on whatsapp</p>
+                <p>Chat on WhatsApp</p>
 
                 <div class="whatsapp">
 
@@ -328,11 +331,11 @@
 </main>
 
 <footer class="footer">
-    <p>&copy; 2026 Polycarp Magati. All rights reserved.</p>
+    <p>&copy; <span id="current-year">2026</span> Polycarp Magati. All rights reserved.</p>
 
     <p>Built with HTML, CSS and JavaScript.</p>
 </footer>
 
-<script src="script.js"></script>
+<script src="script.js" defer></script>
 </body>
 </html>
