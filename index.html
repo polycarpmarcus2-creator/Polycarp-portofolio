@@ -1,360 +1,166 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Polycarp Magati | Full-Stack Developer</title>
-<link rel="canonical" href="https://polycarp-portofolio.vercel.app/">
-    <meta name="description"
-      content="Polycarp Magati is a Software Engineering student and full-stack web developer building practical web applications using JavaScript, React, Node.js, Express and PostgreSQL.">
-
-<meta name="keywords"
-      content="Polycarp Magati, Software Engineer, Web Developer, JavaScript Developer, PERN Stack Developer">
-
-<meta name="author" content="Polycarp Magati">
-
-<meta name="robots" content="index, follow">
-<meta name="theme-color" content="#f2f7f3">
-<script>
-try { document.documentElement.dataset.theme = localStorage.getItem('portfolio-theme') === 'dark' ? 'dark' : 'light'; } catch { document.documentElement.dataset.theme = 'light'; }
-</script>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": "https://polycarp-portofolio.vercel.app/#person",
-  "url": "https://polycarp-portofolio.vercel.app/",
-  "name": "Polycarp Magati",
-  "jobTitle": "Software Engineering Student and Full-Stack Web Developer",
-  "description": "Polycarp builds practical web applications using JavaScript, React, Node.js, Express and PostgreSQL.",
-  "knowsAbout": ["Web development", "JavaScript", "React", "Node.js", "Express", "PostgreSQL", "REST APIs"],
-  "sameAs": [
-    "https://github.com/polycarpmarcus2-creator",
-    "https://www.linkedin.com/in/polycarp-magati-12b23336a/"
-  ]
-}
-</script>
-<meta property="og:locale" content="en_KE">
-<meta property="og:title" content="Polycarp Magati | Full-Stack Developer">
-
-<meta property="og:description"
-      content="Explore my projects, skills and journey in software engineering.">
-
-<meta property="og:type" content="website">
-
-<meta property="og:site_name" content="Polycarp Magati Portfolio">
-<meta property="og:url" content="https://polycarp-portofolio.vercel.app/">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Abel&family=Inter:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Polycarp Magati | Full-Stack Developer</title>
+  <meta name="description" content="Polycarp Magati is a Software Engineering student and full-stack developer building practical web applications, APIs, and business tools." />
+  <meta name="author" content="Polycarp Magati" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#f4f7fb" />
+  <link rel="canonical" href="https://polycarp-portofolio.vercel.app/" />
+  <meta property="og:locale" content="en_KE" />
+  <meta property="og:title" content="Polycarp Magati | Full-Stack Developer" />
+  <meta property="og:description" content="Selected full-stack projects in finance, community marketplaces, healthcare retail, and counter operations." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Polycarp Magati Portfolio" />
+  <meta property="og:url" content="https://polycarp-portofolio.vercel.app/" />
+  <script>
+    try { document.documentElement.dataset.theme = localStorage.getItem('portfolio-theme') === 'dark' ? 'dark' : 'light'; }
+    catch { document.documentElement.dataset.theme = 'light'; }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://polycarp-portofolio.vercel.app/#person",
+    "url": "https://polycarp-portofolio.vercel.app/",
+    "name": "Polycarp Magati",
+    "jobTitle": "Software Engineering Student and Full-Stack Developer",
+    "description": "Polycarp builds practical web applications and backend APIs using JavaScript, Node.js, Express, and PostgreSQL.",
+    "knowsAbout": ["Web development", "JavaScript", "Node.js", "Express", "PostgreSQL", "REST APIs"],
+    "sameAs": ["https://github.com/polycarpmarcus2-creator", "https://www.linkedin.com/in/polycarp-magati-12b23336a/"]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-<header>
-    <nav class="navbar">
-        <a class="logo" href="#home" aria-label="Polycarp Magati home">Polycarp Magati</a>
-        <ul class="nav-list" id="primary-nav">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <div class="nav-controls">
-            <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark theme" aria-pressed="false">
-                <i class="fa-solid fa-moon" aria-hidden="true"></i><span>Dark theme</span>
-            </button>
-            <button type="button" id="mobile-menu" aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation menu">
-                <span></span><span></span><span></span>
-            </button>
-        </div>
-    </nav>
+<header class="site-header">
+  <nav class="navbar" aria-label="Main navigation">
+    <a class="logo" href="#home" aria-label="Polycarp Magati home">PM<span>.</span></a>
+    <ul class="nav-list" id="primary-nav">
+      <li><a href="#projects">Work</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-controls">
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark theme" aria-pressed="false">
+        <i class="fa-solid fa-moon" aria-hidden="true"></i><span>Dark</span>
+      </button>
+      <button type="button" id="mobile-menu" aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
 </header>
-<hr>
-
 <main>
-    <section class="hero-section" id="home">
-        <div class="hero-container">
-
-
-
-          <div class="subtitle-top">SOFTWARE ENGINEER</div>
-          <h1 class="main-title">Polycarp Magati</h1>
-          <div class="subtitle">
-                <p class="tag-lines">
-                 Full-Stack Web Developer | JavaScript & PERN Stack
-                </p>
-          </div>
-
-          <div class="bio">
-    <p class="bio-text">
-        I build modern, responsive web applications and practical
-        digital solutions that solve real-world problems using
-        JavaScript, HTML, CSS, Node.js, Express and PostgreSQL.
-    </p>
+  <section class="hero-section" id="home" aria-labelledby="hero-title">
+    <div class="hero-container">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> SOFTWARE ENGINEERING STUDENT · FULL-STACK DEVELOPER</p>
+        <h1 class="main-title" id="hero-title">Polycarp Magati</h1>
+        <p class="tag-lines">I build useful web apps and APIs.</p>
+        <p class="bio-text">I turn business and community needs into clear, database-backed products with JavaScript, Node.js, and PostgreSQL.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          <a class="button button-secondary" href="mailto:polycarpmarcus2@gmail.com">Contact me</a>
+        </div>
+        <div class="social-links" aria-label="Professional links">
+          <a href="https://github.com/polycarpmarcus2-creator" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+          <a href="https://www.linkedin.com/in/polycarp-magati-12b23336a/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+          <a href="mailto:polycarpmarcus2@gmail.com"><i class="fa-regular fa-envelope" aria-hidden="true"></i> Email</a>
+        </div>
+      </div>
+      <aside class="focus-card" aria-label="Development focus and education">
+        <div class="focus-card-top"><span class="focus-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></span><span class="focus-label">CURRENT FOCUS</span></div>
+        <h2>Building end-to-end products</h2>
+        <ul class="focus-list">
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Responsive web interfaces</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> REST APIs and integrations</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Relational data workflows</li>
+        </ul>
+        <div class="education-note"><span>EDUCATION</span><strong>Software Engineering</strong><small>Kisii University · 2025–present</small></div>
+      </aside>
     </div>
+  </section>
+
+  <section class="projects-section page-section" id="projects" aria-labelledby="projects-title">
+    <div class="section-inner">
+      <div class="section-heading section-heading-row">
+        <div><p class="eyebrow">SELECTED WORK</p><h2 id="projects-title">Projects built for real workflows</h2></div>
+        <p class="section-intro">A few products I have designed, built, and improved.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-card-top"><span class="project-icon finance"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span><span class="project-type">FINANCE · WEB APP</span></div>
+          <h3>Finora</h3>
+          <p>A personal finance tracker for income, expenses, savings, and borrowing. Monthly analytics help users understand where their money goes.</p>
+          <div class="project-tech" aria-label="Technologies"><span>JavaScript</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span></div>
+          <div class="project-actions"><a class="button button-primary" href="https://finora-2-frontend.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a class="button button-secondary" href="https://github.com/polycarpmarcus2-creator/finora-2" target="_blank" rel="noopener noreferrer">Source code</a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-card-top"><span class="project-icon community"><i class="fa-solid fa-house-chimney" aria-hidden="true"></i></span><span class="project-type">COMMUNITY · MARKETPLACE</span></div>
+          <h3>GusiiHub</h3>
+          <p>A Kisii-focused marketplace where residents and students can discover rental homes and local listings from the community.</p>
+          <div class="project-tech" aria-label="Technologies"><span>JavaScript</span><span>Node.js</span><span>PostgreSQL</span><span>Responsive UI</span></div>
+          <div class="project-actions"><a class="button button-primary" href="https://gusiihub.vergecore.co.ke" target="_blank" rel="noopener noreferrer">Live demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-card-top"><span class="project-icon health"><i class="fa-solid fa-prescription-bottle-medical" aria-hidden="true"></i></span><span class="project-type">HEALTHCARE · RETAIL</span></div>
+          <h3>AegisFlow Pharmacy POS</h3>
+          <p>A pharmacy counter and inventory system for barcode-assisted checkout, batch and expiry tracking, prescriptions, and payment records.</p>
+          <div class="project-tech" aria-label="Technologies"><span>JavaScript</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>Barcode scanning</span></div>
+          <div class="project-actions"><a class="button button-primary" href="https://pharmaceuticalpos.vergecore.co.ke" target="_blank" rel="noopener noreferrer">Live demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a class="button button-secondary" href="https://github.com/polycarpmarcus2-creator/aegisflow-pharmaceutical" target="_blank" rel="noopener noreferrer">Source code</a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-card-top"><span class="project-icon retail"><i class="fa-solid fa-print" aria-hidden="true"></i></span><span class="project-type">RETAIL · COUNTER OPERATIONS</span></div>
+          <h3>Leonestar Counter &amp; Print POS</h3>
+          <p>A service-counter workflow for checkout, print-job pricing, payment capture, and monitoring connected printers and scanners.</p>
+          <div class="project-tech" aria-label="Technologies"><span>JavaScript</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>Device integration</span></div>
+          <div class="project-actions"><a class="button button-secondary" href="https://github.com/polycarpmarcus2-creator/leonestar" target="_blank" rel="noopener noreferrer">Source code <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-card-top"><span class="project-icon retail"><i class="fa-solid fa-computer" aria-hidden="true"></i></span><span class="project-type">CYBER CAFÉ · POINT OF SALE</span></div>
+          <h3>Cyber POS</h3>
+          <p>A web-based point of sale for cyber café counter service, designed to make service checkout and daily sales easier to manage.</p>
+          <div class="project-tech" aria-label="Project focus"><span>Cyber café</span><span>Service checkout</span><span>Counter sales</span></div>
+          <div class="project-actions"><a class="button button-primary" href="https://cyberpos.vergecore.co.ke" target="_blank" rel="noopener noreferrer">Live demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+        </article>
+      </div>
     </div>
-</section>
+  </section>
 
-
-<section class="about-section" id="about">
-    <div class="about-container">
-
-    <div class="section-heading">
-        <h2>About Me</h2>
-        <p>Get to know me</p>
+  <section class="skills-section page-section" id="skills" aria-labelledby="skills-title">
+    <div class="section-inner">
+      <div class="section-heading"><p class="eyebrow">TOOLKIT</p><h2 id="skills-title">Technical skills</h2><p class="section-intro">Grouped by how I use them.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-icon"><i class="fa-solid fa-window-maximize" aria-hidden="true"></i></span><h3>Frontend</h3><p>HTML5 · CSS3 · JavaScript · Bootstrap</p><small>Currently learning React</small></article>
+        <article class="skill-card"><span class="skill-icon"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></span><h3>Backend &amp; APIs</h3><p>Node.js · Express · REST APIs · Authentication</p></article>
+        <article class="skill-card"><span class="skill-icon"><i class="fa-solid fa-database" aria-hidden="true"></i></span><h3>Data &amp; delivery</h3><p>PostgreSQL · SQL · Git · GitHub · Postman · Vercel</p></article>
+      </div>
     </div>
+  </section>
 
-    <div class="about-content">
-        <div class="about-text">
-            <h3>Building solutions through technology.</h3>
-
-            <p>
-                I'm Polycarp Magati, a Software Engineering student
-                passionate about building practical software solutions
-                and solving real-world problems through technology.
-            </p>
-
-            <p>
-                My development journey focuses on full-stack web
-                development, working with JavaScript, HTML, CSS, React (currently learning), Node.js,
-                Express and PostgreSQL.
-            </p>
-
-            <p>
-                I enjoy turning ideas into functional applications,
-                learning new technologies and continuously improving
-                my software engineering skills.
-            </p>
-        </div>
+  <section class="about-section page-section" id="about" aria-labelledby="about-title">
+    <div class="section-inner about-layout">
+      <div><p class="eyebrow">A LITTLE ABOUT ME</p><h2 id="about-title">Focused on useful software.</h2></div>
+      <div class="about-copy"><p>I’m a Software Engineering student at Kisii University. I enjoy shaping practical ideas into reliable full-stack applications, from the interface through the API and database.</p><p>I’m open to internships, junior software roles, and freelance projects where I can keep learning and contribute to useful products.</p></div>
     </div>
-</div>
-</section>
+  </section>
 
-<section class="skills-section" id="skills">
-    <div class="skills-container">
-
-        <div class="section-heading">
-            <h2>My Technical Skills</h2>
-            <p>Technologies I work with</p>
-        </div>
-
-        <div class="skills-grid">
-
-            <div class="skill-card">
-                <h3>Frontend Development</h3>
-                <p> <i class="fa-brands fa-html5"></i>  HTML5</p>
-                <p><i class="fa-brands fa-css3-alt"></i>  CSS3</p>
-                <p><i class="fa-brands fa-js"></i>  JavaScript</p>
-                <p><i class="fa-brands fa-react"></i>  React</p>
-                <p><i class="fa-brands fa-bootstrap"></i>  Bootstrap</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>Backend Development</h3>
-                <p><i class="fa-brands fa-node-js"></i>  Node.js</p>
-                <p><i class="fa-solid fa-server"></i>   Express.js</p>
-                <p><i class="fa-solid fa-network-wired"></i>  REST APIs</p>
-            </div>
-            <div class="skill-card">
-                <h3>Database</h3>
-                <p><i class="fa-solid fa-database"></i> PostgreSQL</p>
-                <p><i class="fa-solid fa-database"></i>  SQL</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>Development Tools</h3>
-                <p><i class="fa-brands fa-github"></i>  Git & GitHub</p>
-                <p><i class="fa-solid fa-paper-plane"></i>  Postman</p>
-                <p><i class="fa-solid  fa-code"></i>  VS Code</p>
-            </div>
-
-        </div>
+  <section class="contact-section page-section" id="contact" aria-labelledby="contact-title">
+    <div class="section-inner contact-panel">
+      <div><p class="eyebrow">LET’S CONNECT</p><h2 id="contact-title">Have a project in mind?</h2><p>Reach out about internships, software roles, collaborations, or freelance work.</p></div>
+      <div class="contact-actions"><a class="button button-primary" href="mailto:polycarpmarcus2@gmail.com"><i class="fa-regular fa-envelope" aria-hidden="true"></i> polycarpmarcus2@gmail.com</a><a class="button button-secondary" href="https://wa.me/254768307708?text=Hello%20Polycarp%2C%20I%20visited%20your%20portfolio." target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a></div>
     </div>
-</section>
-
-<section class="projects-section" id="projects">
-    <div class="projects-container">
-
-        <div class="section-heading">
-            <h2>My Projects</h2>
-            <p>Some things I've been building</p>
-        </div>
-
-        <div class="projects-grid">
-
-            <!-- Finora -->
-            <div class="project-card">
-                <div class="project-info">
-                    <h3>Finora</h3>
-
-                    <p>
-                        A personal finance tracker for recording income and expenses,
-                        organizing categories, reviewing monthly analytics, and
-                        keeping savings and borrowing activity in view.
-                    </p>
-
-                    <div class="project-tech">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                        <span>Node.js</span>
-                        <span>Express</span>
-                        <span>PostgreSQL</span>
-                    </div>
-
-                    <a href="https://finora-2-frontend.vercel.app/" class="project-link">View Project</a>
-                </div>
-            </div>
-
-            <!-- GusiiHub -->
-            <div class="project-card">
-                <div class="project-info">
-                    <h3>GusiiHub</h3>
-
-                    
-
-                    <p>
-                        A housing and community marketplace for Kisii. GusiiHub helps
-                        people discover homes, connect with landlords, and
-                        find local items listed by registered users.
-                    </p>
-
-                   
-
-                    <div class="project-tech">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                        <span>Node.js</span>
-                        <span>PostgreSQL</span>
-                    </div>
-
-                    <a href="https://gusiihub-frontend.vercel.app/" class="project-link">View Project</a>
-
-                    <span class="project-status project-live">Live</span>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-
-<section class="experience-section" id="experience">
-
-    <div class="experience-container">
-
-        <div class="section-heading">
-            <h2>Experience & Background</h2>
-            <p>My engineering journey</p>
-        </div>
-
-        <div class="experience-grid">
-
-            <div class="experience-card">
-                <h3>Software Engineering</h3>
-                <span class="experience-date">2025 – Present</span>
-
-                <h4>Kisii University</h4>
-
-                <p>
-                    Pursuing Software Engineering with a focus on
-                    programming, database systems, software design
-                    and web application development.
-                </p>
-            </div>
-
-            <div class="experience-card">
-                <h3>Full-Stack Development</h3>
-                <span class="experience-date">Personal Projects</span>
-
-                <h4>Independent Development</h4>
-
-                <p>
-                    Building practical web applications using
-                    JavaScript,Html5,css3,React, Node.js, Express and PostgreSQL.
-                    Currently improving Finora and growing GusiiHub, a live housing and
-                    community marketplace, while exploring solutions to
-                    real-world problems through software.
-                </p>
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-
-<section class="contact-section" id="contact">
-
-    <div class="contact-container">
-
-        <div class="section-heading">
-            <h2>Get In Touch</h2>
-            <p>Let's connect and build something meaningful.</p>
-        </div>
-
-        <div class="contact-content">
-
-            <h3>Have a project or opportunity?</h3>
-
-            <p>
-                I'm open to software development opportunities,
-                collaborations and freelance projects.
-            </p>
-
-            <div class="contact-links">
-
-                <a href="mailto:polycarpmarcus2@gmail.com">
-                    Email Me
-                </a>
-
-                <a href="https://github.com/polycarpmarcus2-creator" target="_blank" rel="noopener noreferrer">
-                    GitHub
-                </a>
-
-                <a href="https://www.linkedin.com/in/polycarp-magati-12b23336a/" target="_blank" rel="noopener noreferrer">
-                    LinkedIn
-                </a>
-                </div>
-
-                <p>Chat on WhatsApp</p>
-
-                <div class="whatsapp">
-
-                <a href="https://wa.me/254768307708?text=Hello%20Polycarp%2C%20I%20visited%20your%20portfolio."
-   target="_blank"
-   rel="noopener noreferrer"
-   class="whatsapp-btn"
-   aria-label="Chat with me on WhatsApp">
-
-    <i class="fa-brands fa-whatsapp"></i>Chat on WhatsApp
-
-
-</a>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
+  </section>
 </main>
-
-<footer class="footer">
-    <p>&copy; <span id="current-year">2026</span> Polycarp Magati. All rights reserved.</p>
-
-    <p>Built with HTML, CSS and JavaScript.</p>
-</footer>
-
+<footer class="footer"><p>© <span id="current-year">2026</span> Polycarp Magati · Built with HTML, CSS, and JavaScript.</p><a href="https://github.com/polycarpmarcus2-creator" target="_blank" rel="noopener noreferrer">GitHub <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></footer>
 <script src="script.js" defer></script>
 </body>
 </html>

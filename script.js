@@ -32,7 +32,7 @@ function applyTheme(theme, save = false) {
     themeToggle?.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
     if (themeIcon) themeIcon.className = `fa-solid ${dark ? 'fa-sun' : 'fa-moon'}`;
     if (themeLabel) themeLabel.textContent = dark ? 'Light theme' : 'Dark theme';
-    themeColorMeta?.setAttribute('content', dark ? '#111b18' : '#f2f7f3');
+    themeColorMeta?.setAttribute('content', dark ? '#0c1727' : '#f4f7fb');
     if (save) {
         try { localStorage.setItem('portfolio-theme', dark ? 'dark' : 'light'); } catch { /* Keep theme usable when storage is blocked. */ }
     }
