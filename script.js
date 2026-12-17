@@ -47,3 +47,4 @@ themeToggle?.addEventListener('click', () => {
 });
 
 if (currentYear) currentYear.textContent = String(new Date().getFullYear());
+
