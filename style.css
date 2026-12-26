@@ -1230,3 +1230,65 @@ h1, h2, h3, .logo {
   .project-card::after,
   .exploring-card::after { right: -145px; bottom: -170px; opacity: 0.72; }
 }
+
+
+/* Tool logos and project links in the skill cards */
+.skill-tags .skill-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+}
+.skill-tag i {
+  font-size: 0.94rem;
+  line-height: 1;
+}
+.skill-tag i:not([class*="devicon-"]) {
+  color: var(--accent);
+}
+.skill-card small i {
+  margin-left: 3px;
+  font-size: 1rem;
+}
+.skill-project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  width: fit-content;
+  margin-top: 17px;
+  color: var(--accent);
+  font-size: 0.84rem;
+  font-weight: 750;
+  text-decoration: none;
+}
+.skill-project-link:hover {
+  color: var(--accent-hover);
+}
+.skill-project-link i {
+  transition: transform 160ms ease;
+}
+.skill-project-link:hover i {
+  transform: translateX(3px);
+}
+@media (max-width: 680px) {
+  .skill-tags .skill-tag {
+    padding: 6px 9px;
+  }
+}
+
+
+/* WhatsApp contact button */
+.button-whatsapp {
+  border: 1px solid #128c4a;
+  background: #128c4a;
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(18, 140, 74, 0.2);
+}
+.button-whatsapp:hover {
+  border-color: #0e773e;
+  background: #0e773e;
+  color: #fff;
+}
+.button-whatsapp i {
+  color: currentColor;
+}
