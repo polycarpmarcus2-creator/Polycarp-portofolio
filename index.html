@@ -34,7 +34,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -45,6 +45,7 @@
     <ul class="nav-list" id="primary-nav">
       <li><a href="#projects">Work</a></li>
       <li><a href="#skills">Skills</a></li>
+      <li><a href="#exploring">Learning</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -62,10 +63,10 @@
   <section class="hero-section" id="home" aria-labelledby="hero-title">
     <div class="hero-container">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> SOFTWARE ENGINEERING STUDENT · FULL-STACK DEVELOPER</p>
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> SOFTWARE ENGINEERING STUDENT · FULL-STACK DEVELOPER · BACKEND &amp; AUTOMATION</p>
         <h1 class="main-title" id="hero-title">Polycarp Magati</h1>
-        <p class="tag-lines">I build useful web apps and APIs.</p>
-        <p class="bio-text">I turn business and community needs into clear, database-backed products with JavaScript, Node.js, and PostgreSQL.</p>
+        <p class="tag-lines">I build practical software systems, APIs, and automated workflows.</p>
+        <p class="bio-text">I build database-backed applications and integrations that turn real business needs into reliable software with JavaScript, Node.js, and PostgreSQL.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#projects">Explore my work <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
           <a class="button button-secondary" href="mailto:polycarpmarcus2@gmail.com">Contact me</a>
@@ -137,11 +138,31 @@
 
   <section class="skills-section page-section" id="skills" aria-labelledby="skills-title">
     <div class="section-inner">
-      <div class="section-heading"><p class="eyebrow">TOOLKIT</p><h2 id="skills-title">Technical skills</h2><p class="section-intro">Grouped by how I use them.</p></div>
+      <div class="section-heading section-heading-row">
+        <div><p class="eyebrow">TOOLKIT</p><h2 id="skills-title">Technical skills</h2></div>
+        <p class="section-intro">Grouped by the work I do, with learning clearly marked.</p>
+      </div>
       <div class="skills-grid">
-        <article class="skill-card"><span class="skill-icon"><i class="fa-solid fa-window-maximize" aria-hidden="true"></i></span><h3>Frontend</h3><p>HTML5 · CSS3 · JavaScript · Bootstrap</p><small>Currently learning React</small></article>
-        <article class="skill-card"><span class="skill-icon"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></span><h3>Backend &amp; APIs</h3><p>Node.js · Express · REST APIs · Authentication</p></article>
-        <article class="skill-card"><span class="skill-icon"><i class="fa-solid fa-database" aria-hidden="true"></i></span><h3>Data &amp; delivery</h3><p>PostgreSQL · SQL · Git · GitHub · Postman · Vercel</p></article>
+        <article class="skill-card"><span class="skill-icon"><i class="fa-brands fa-js" aria-hidden="true"></i></span><h3>Programming</h3><p class="skill-summary">Language fundamentals for clear, asynchronous application code.</p><div class="skill-tags"><span>JavaScript (ES6+)</span><span>Async JavaScript</span><span>Promises</span><span>async/await</span></div></article>
+        <article class="skill-card"><span class="skill-icon"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></span><h3>Frontend development</h3><p class="skill-summary">Responsive layouts and interfaces for desktop and mobile.</p><div class="skill-tags"><span>HTML5</span><span>CSS3</span><span>Responsive design</span><span>Bootstrap</span></div><small>Currently learning: React</small></article>
+        <article class="skill-card"><span class="skill-icon"><i class="fa-solid fa-server" aria-hidden="true"></i></span><h3>Backend development</h3><p class="skill-summary">Server routes, business logic, and maintainable APIs.</p><div class="skill-tags"><span>Node.js</span><span>Express.js</span><span>REST APIs</span><span>ES Modules</span><span>Middleware</span><span>CRUD</span><span>Error handling</span></div></article>
+        <article class="skill-card"><span class="skill-icon"><i class="fa-solid fa-database" aria-hidden="true"></i></span><h3>Database engineering</h3><p class="skill-summary">Relational data models, constraints, and SQL workflows.</p><div class="skill-tags"><span>PostgreSQL</span><span>SQL</span><span>Relational design</span><span>Relationships</span><span>Foreign keys</span><span>Constraints</span><span>Database queries</span></div></article>
+        <article class="skill-card"><span class="skill-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></span><h3>Authentication &amp; security</h3><p class="skill-summary">Protecting accounts, passwords, and application routes.</p><div class="skill-tags"><span>JWT</span><span>bcrypt</span><span>Protected routes</span><span>Authentication middleware</span></div></article>
+        <article class="skill-card"><span class="skill-icon"><i class="fa-solid fa-plug" aria-hidden="true"></i></span><h3>API integration</h3><p class="skill-summary">Connecting payment services and external systems reliably.</p><div class="skill-tags"><span>Axios</span><span>M-Pesa Daraja API</span><span>Webhooks</span><span>Payment callbacks</span><span>External APIs</span></div></article>
+        <article class="skill-card"><span class="skill-icon"><i class="fa-solid fa-robot" aria-hidden="true"></i></span><h3>Automation &amp; data extraction</h3><p class="skill-summary">Automated browser journeys and repeatable data workflows.</p><div class="skill-tags"><span>n8n</span><span>Playwright</span><span>Browser automation</span><span>Web scraping</span><span>Multi-page crawling</span><span>Workflow processing</span></div></article>
+        <article class="skill-card"><span class="skill-icon"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></span><h3>AI integration</h3><p class="skill-summary">Using AI services for classification and data processing.</p><div class="skill-tags"><span>Gemini API</span><span>AI lead classification</span><span>Automated data processing</span></div></article>
+        <article class="skill-card"><span class="skill-icon"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i></span><h3>Tools &amp; deployment</h3><p class="skill-summary">Version control, API inspection, hosted databases, and releases.</p><div class="skill-tags"><span>Git</span><span>GitHub</span><span>Postman</span><span>Neon PostgreSQL</span><span>Render</span><span>Vercel</span></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="exploring-section page-section" id="exploring" aria-labelledby="exploring-title">
+    <div class="section-inner">
+      <div class="section-heading"><p class="eyebrow">IN PROGRESS</p><h2 id="exploring-title">Currently exploring</h2><p class="section-intro">Areas I’m actively building familiarity with.</p></div>
+      <div class="exploring-grid">
+        <article class="exploring-card"><span class="skill-icon"><i class="fa-brands fa-react" aria-hidden="true"></i></span><h3>React development</h3><p>Learning component-based interfaces and modern frontend patterns.</p></article>
+        <article class="exploring-card"><span class="skill-icon"><i class="fa-solid fa-spider" aria-hidden="true"></i></span><h3>Advanced browser automation</h3><p>Exploring reliable automation for multi-page browser workflows.</p></article>
+        <article class="exploring-card"><span class="skill-icon"><i class="fa-solid fa-code-branch" aria-hidden="true"></i></span><h3>Further backend engineering</h3><p>Deepening API design, data workflows, and maintainable server-side systems.</p></article>
       </div>
     </div>
   </section>
@@ -149,7 +170,7 @@
   <section class="about-section page-section" id="about" aria-labelledby="about-title">
     <div class="section-inner about-layout">
       <div><p class="eyebrow">A LITTLE ABOUT ME</p><h2 id="about-title">Focused on useful software.</h2></div>
-      <div class="about-copy"><p>I’m a Software Engineering student at Kisii University. I enjoy shaping practical ideas into reliable full-stack applications, from the interface through the API and database.</p><p>I’m open to internships, junior software roles, and freelance projects where I can keep learning and contribute to useful products.</p></div>
+      <div class="about-copy"><p>I’m a Software Engineering student at Kisii University, interested in backend engineering, practical software systems, and automation. I enjoy connecting interfaces, APIs, and databases to make useful products.</p><p>My approach is to understand the real workflow first, then build clear, maintainable software around it. I’m open to internships, junior software roles, and freelance projects where I can keep learning and contribute.</p></div>
     </div>
   </section>
 
