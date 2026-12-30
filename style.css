@@ -3,9 +3,9 @@
   --page-bg: #f5f7fb;
   --surface: #ffffff;
   --surface-soft: #edf2f8;
-  --text: #15263b;
+  --text: #3313ed;
   --text-muted: #5a6b7f;
-  --accent: #16717b;
+  --accent: #16367b;
   --accent-hover: #105960;
   --border: #dce5ed;
   --button-bg: #176b78;
@@ -198,8 +198,16 @@ a {
   align-items: center;
   gap: 9px;
 }
-
+.status-dot {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 8px;
+  border-radius: 50%;
+  background: #163ef0;
+  box-shadow: 0 0 0 4px rgba(49, 167, 130, 0.12);
+}
 .main-title {
+  font-family:'Space Grotesk', sans-serif !important;
   margin: 0;
   color: var(--text);
   font-size: clamp(3.1rem, 7vw, 5.5rem);
@@ -793,7 +801,8 @@ a {
   background: color-mix(in srgb, var(--accent) 20%, var(--surface));
 }
 
-/* Theme-matched portfolio wallpapers */
+
+
 :root {
   --portfolio-wallpaper: url('/assets/images/portfolio-light-background.jpeg');
   --portfolio-wallpaper-wash: linear-gradient(90deg, rgba(245, 247, 251, 0.18), rgba(245, 247, 251, 0.62));
@@ -822,7 +831,7 @@ body {
   backdrop-filter: blur(14px);
 }
 
-/* Compact dropdown anchored below the right-side menu button */
+
 @media (max-width: 680px) {
   .nav-list {
     top: calc(100% + 10px);
@@ -937,6 +946,7 @@ h1, h2, h3, .logo {
 .hero-container { width: min(1190px, 100%); gap: clamp(42px, 7vw, 96px); }
 .hero-copy { position: relative; z-index: 1; }
 .main-title {
+  font-family:'Plus jakarta Sans', sans-serif;
   max-width: 800px;
   font-size: clamp(3.4rem, 7.5vw, 6.2rem);
   font-weight: 700;
@@ -1146,24 +1156,24 @@ h1, h2, h3, .logo {
 :root {
   --accent: #147fb7;
   --accent-hover: #0d6fa3;
-  --button-bg: linear-gradient(135deg, #299bd2, #147fb7);
-  --button-hover: linear-gradient(135deg, #218dc3, #106e9f);
+  --button-bg: linear-gradient(135deg, #3e4df8, #147fb7);
+  --button-hover: linear-gradient(135deg, #1D4ED8, #106e9f);
   --portfolio-wallpaper-wash: linear-gradient(110deg, rgba(245, 249, 255, 0.92) 0%, rgba(245, 249, 255, 0.75) 48%, rgba(245, 249, 255, 0.58) 100%);
 }
 :root[data-theme="dark"] {
   --accent: #72c8ee;
   --accent-hover: #a2e0fa;
-  --button-bg: linear-gradient(135deg, #248fbe, #146f9f);
-  --button-hover: linear-gradient(135deg, #2d9ecf, #1a7caf);
+  --button-bg: linear-gradient(135deg, #2563EB, #2563EB);
+  --button-hover: linear-gradient(135deg, #1D4ED8, #1D4ED8);
 }
 .button-primary {
   background: var(--button-bg);
-  box-shadow: 0 9px 20px rgba(20, 127, 183, 0.22);
+  box-shadow: 0 9px 20px rgba(35, 55, 227, 0.22);
 }
 .button-primary:hover { background: var(--button-hover); }
 .skill-icon {
-  background: linear-gradient(145deg, #2a9bd0, #147fb7);
-  box-shadow: 0 8px 20px rgba(20, 127, 183, 0.2);
+  background: linear-gradient(145deg, #1951eb, #147fb7);
+  box-shadow: 0 8px 20px rgba(20, 60, 237, 0.2);
 }
 :root[data-theme="dark"] .skill-icon {
   background: linear-gradient(145deg, #258ebc, #146f9f);
@@ -1288,16 +1298,16 @@ h1, h2, h3, .logo {
 }
 
 
-/* WhatsApp contact button */
+
 .button-whatsapp {
   border: 1px solid #128c4a;
-  background: #128c4a;
+  background: #25D366;
   color: #fff;
   box-shadow: 0 8px 20px rgba(18, 140, 74, 0.2);
 }
 .button-whatsapp:hover {
-  border-color: #0e773e;
-  background: #0e773e;
+  border-color: #26e03c;
+  background: #2ef42e;
   color: #fff;
 }
 .button-whatsapp i {
