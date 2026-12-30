@@ -198,14 +198,7 @@ a {
   align-items: center;
   gap: 9px;
 }
-.status-dot {
-  width: 8px;
-  height: 8px;
-  flex: 0 0 8px;
-  border-radius: 50%;
-  background: #31a782;
-  box-shadow: 0 0 0 4px rgba(49, 167, 130, 0.12);
-}
+
 .main-title {
   margin: 0;
   color: var(--text);
